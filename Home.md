@@ -10,6 +10,6 @@ first this line in a command line prompt (preceded with sudo on linux)
 
 wait ca 30 seconds
 
-than this line
+then this line
 
 `$ json-server --watch db.json`
