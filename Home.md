@@ -16,4 +16,4 @@ then this line
 `$ json-server --watch db.json`
 
 
-optionally yoou can integrate faker js
+optionally you can integrate faker js
